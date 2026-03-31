@@ -1,0 +1,9 @@
+use hospital
+
+db.patients.insertOne({
+  name: "Thara",
+  age: 58,
+  city: "Chennai"
+})
+
+db.patients.find()
